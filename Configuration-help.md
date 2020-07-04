@@ -1,12 +1,10 @@
 # How-to work with this plugin
 
-For a list of functions https://github.com/TheServer-wtf/TSMenu/wiki/Functions[Click here]!
+For a list of functions [Click here](https://github.com/TheServer-wtf/TSMenu/wiki/Functions)!
 
-For a list of Materials https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html[Click here]
+For a list of Materials [Click here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
-.first.yml
-[source,yaml]
-----
+```yaml
 # The title of the menu
 TITLE: '&6My &dFirst &eMenu'
 # If this is set, the plugin will check if the player has the specified permission before opening the menu
@@ -79,4 +77,4 @@ ITEMS:
     function: menu
     # Menu to open when clicked
     menu: second
-----
+```
