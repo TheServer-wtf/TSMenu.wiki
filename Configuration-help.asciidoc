@@ -1,6 +1,6 @@
 # How-to work with this plugin
 
-For a list of functions Click here!
+For a list of functions https://github.com/TheServer-wtf/TSMenu/wiki/Functions[Click here]!
 
 For a list of Materials https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html[Click here]
 
