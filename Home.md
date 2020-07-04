@@ -1,4 +1,4 @@
 Welcome to the TSMenu wiki!
 
 Pages:
-* Configuration help
+* [Configuration help](https://github.com/TheServer-wtf/TSMenu/wiki/Configuration-help)
