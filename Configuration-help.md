@@ -9,6 +9,8 @@ For a list of Materials [Click here](https://hub.spigotmc.org/javadocs/bukkit/or
 TITLE: '&6My &dFirst &eMenu'
 # If this is set, the plugin will check if the player has the specified permission before opening the menu
 PERMISSION: ''
+# If this is set, the player can open the menu with this command
+COMMAND: 'firstmenu'
 # How many rows? This must be between 1 and 6, meaning 0 and 7 are invalid values
 ROWS: 2
 # List of items
