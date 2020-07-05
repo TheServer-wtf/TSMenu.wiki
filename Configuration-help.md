@@ -74,6 +74,8 @@ ITEMS:
     - '&fThis item opens'
     - '&aa new menu!'
     position: 0
+    # If you have a resource pack and you use a custom model, provide the CustomModelData NBT tag here
+    custommodeldata: 123
     function: menu
     # Menu to open when clicked
     menu: second
