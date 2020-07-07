@@ -5,3 +5,5 @@
    * To run a command as the console prefix the line with 'CONSOLE$' (This is case-sensitive!!!)
 2. menu
    * Open the specified menu for the player
+3. close
+   * Self-explanatory, closes the menu when clicked
