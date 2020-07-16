@@ -81,4 +81,15 @@ ITEMS:
     function: menu
     # Menu to open when clicked
     menu: second
+  itemupdate:
+    name: '&5Magic'
+    material: CLAY_BALL
+    amount: 7
+    position: 1
+    custommodeldata: 7
+    function: cmdata
+    # The name of the item in TSItem plugin
+    tsitem: menu
+    # The new custom model data
+    newdata: 7
 ```
