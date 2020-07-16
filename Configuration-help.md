@@ -92,4 +92,31 @@ ITEMS:
     tsitem: menu
     # The new custom model data
     newdata: 7
+  updater:
+    name: '&7&lUpdater'
+    lore:
+    - '&9Click this to update any item,'
+    - '&aand do a function at the same time'
+    material: BRICK
+    amount: 2
+    position: 13
+    function: command
+    commands:
+    - say hello there
+    # signal the plugin that you want to update an item
+    update:
+      select:
+        # valid types: tsitem,inhand,offhand,slot
+        type: tsitem
+        # In case of tsitem type, name of the item in the config
+        name: menu
+        # In case of slot type, the number of slot
+        # slot: 15
+        # How many items do we need replacing. Leaving this at 0 or lower will completly disable this
+        limit: 0
+      lore:
+      - '&cUpdated'
+      name: '&eSomething else'
+      custommodeldata: 2
+      material: CLAY_BALL
 ```
