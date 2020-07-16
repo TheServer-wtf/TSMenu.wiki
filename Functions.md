@@ -7,3 +7,5 @@
    * Open the specified menu for the player
 3. close
    * Self-explanatory, closes the menu when clicked
+4. cmdata
+   * This will update an item from TSItem with a new custom model data
